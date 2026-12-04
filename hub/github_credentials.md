@@ -1,5 +1,5 @@
 * github_credentials.md
-* 2025.03.10
+* 2026.12.04
 
 1. DESCRIPTION  
 2. CREDENTIALS  
@@ -67,7 +67,7 @@ Persistence: Local computer
 
 > [!NOTE]
 > Scripts to add the second record:  
-> https://github.com/andry81/contools--admin/tree/HEAD/scripts/Wincred
+> https://github.com/andry81/contools--admin/tree/HEAD/scripts/Windows/Cred
 
 Another fix would be to install the `Git Credential Manager`:  
 https://github.com/git-ecosystem/git-credential-manager  
